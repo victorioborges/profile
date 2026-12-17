@@ -1,0 +1,158 @@
+* {
+  margin: 0px;
+}
+
+h1, h2 {
+  font-weight: 500;
+  margin-top: 0px;
+}
+
+h2 {
+  margin-bottom: 0px;
+}
+
+#profile {
+  border-radius: 99px;
+  width: 150px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 2px solid purple;
+}
+
+body {
+  font-family: Inter, Arial;
+  background-color: rgb(232, 232, 232);
+  color: rgb(38, 34, 34);
+}
+
+p {
+  font-size: 18px;
+}
+
+a {
+  text-decoration: none;
+  color: purple;
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+button {
+  background-color: purple;
+  color: #fff;
+  height: 40px;
+  padding: 0px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(106, 2, 106);
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0px;
+}
+
+li {
+  display: inline-block;
+  margin-right: 16px;
+}
+
+
+.container {
+  /* min-width: 500px; */
+  max-width: 900px;
+  margin-inline: auto;
+  margin-block: 5%;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+
+  h2, a, img {
+    color: rgb(37, 132, 255);
+  }
+  button {
+    background-color: rgb(37, 132, 255);
+  }
+
+  button:hover {
+    background-color: rgb(17, 82, 167);
+  }
+
+  #profile {
+    border: 2px solid rgb(37, 132, 255);
+  }
+
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+
+  h2, a, img {
+    color: green;
+  }
+  button {
+    background-color: green;
+  }
+
+  button:hover {
+    background-color: darkgreen;
+  }
+
+  #profile {
+    border: 2px solid green;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+
+  h2, a, img {
+    color: red;
+  }
+  button {
+    background-color: red;
+  }
+
+  button:hover {
+    background-color: darkred;
+  }
+
+  #profile {
+    border: 2px solid red;
+  }
+
+}
+
+
+.card {
+  background-color: #fff;
+  padding: 32px;
+  margin-block: 24px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+p {
+  max-inline-size: 40ch;
+}
